@@ -1,7 +1,7 @@
 ## Hey there 😃,&nbsp;I'm Vishnu Teja
 
  
-### 🚀 Second Year Computer Science Engineering Student
+### 🚀 Sophomore-Year Computer Science Engineering Student
 
 ## 📌 About Me
 - 🎓 Second Year B.Tech Student
