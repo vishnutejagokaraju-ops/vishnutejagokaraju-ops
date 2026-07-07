@@ -1,4 +1,4 @@
-## Hey there I'm Vishnu Teja
+## Hey there 😃, I'm Vishnu Teja
 
  
 ### 🚀 Second Year Computer Science Engineering Student
